@@ -1,0 +1,11 @@
+packages:
+  "framer-motion": "For premium scroll animations, staggered reveals, and micro-interactions"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes safely"
+
+images: []
+
+notes:
+  - "Pure frontend landing page with deep black dark theme"
+  - "No external images used per user request; entirely CSS/SVG based visuals"
+  - "Animations handled via framer-motion and CSS"

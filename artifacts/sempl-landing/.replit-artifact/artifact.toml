@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Sempl - Secure Document Vault"
+version = "1.0.0"
+id = "artifacts/sempl-landing"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 21237
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/sempl-landing run dev"
+
+[services.env]
+PORT = "21237"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/sempl-landing", "run", "build"]
+publicDir = "artifacts/sempl-landing/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
